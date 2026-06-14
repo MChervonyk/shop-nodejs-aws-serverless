@@ -1,0 +1,375 @@
+{
+  "/ProductServiceStack": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ApiUrl": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ApiUrl"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:55:5)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/ProductServiceStack/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/ProductServiceStack/GetProductsListFunction/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "GetProductsListFunctionB8EBFB54"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:20:29)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/GetProductsByIdFunction/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "GetProductsByIdFunction5FA598FC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:28:29)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiFE734E24"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:36:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Account": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiAccountAF0C6708"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:36:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Endpoint": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiEndpointE57F6293"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:36:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/ProductServiceStack/GetProductsListFunction/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "GetProductsListFunctionServiceRole558E48A3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:20:29)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/GetProductsByIdFunction/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "GetProductsByIdFunctionServiceRoleD20FE016"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:28:29)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/CloudWatchRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiCloudWatchRole8FB624A5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:36:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Deployment/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiDeployment696F4D07d586e1bbf9b3c7430acdf14d73e7c25a"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:36:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/DeploymentStage.prod/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiDeploymentStageprod7C4CB6D5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:36:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Default/OPTIONS/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiOPTIONS674030A1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:36:17)"
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Default/products/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiproducts612C39F6"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...RootResource.addResource in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:47:39)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Default/products/OPTIONS/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiproductsOPTIONS099B9D02"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...RootResource.addResource in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:47:39)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)"
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Default/products/GET/ApiPermission.ProductServiceStackProductServiceApiF6E5F4DA.GET..products": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiproductsGETApiPermissionProductServiceStackProductServiceApiF6E5F4DAGETproducts2CAD3151"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addMethod in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:48:22)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Default/products/GET/ApiPermission.Test.ProductServiceStackProductServiceApiF6E5F4DA.GET..products": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiproductsGETApiPermissionTestProductServiceStackProductServiceApiF6E5F4DAGETproducts60CF323A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addMethod in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:48:22)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Default/products/GET/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiproductsGET2C58D7CE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addMethod in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:48:22)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Default/products/{productId}/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiproductsproductId622E148C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addResource in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:51:50)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Default/products/{productId}/OPTIONS/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiproductsproductIdOPTIONS5E5266B3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addResource in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:51:50)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)"
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Default/products/{productId}/GET/ApiPermission.ProductServiceStackProductServiceApiF6E5F4DA.GET..products.{productId}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiproductsproductIdGETApiPermissionProductServiceStackProductServiceApiF6E5F4DAGETproductsproductId865B954C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addMethod in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:52:25)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Default/products/{productId}/GET/ApiPermission.Test.ProductServiceStackProductServiceApiF6E5F4DA.GET..products.{productId}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiproductsproductIdGETApiPermissionTestProductServiceStackProductServiceApiF6E5F4DAGETproductsproductId921695B0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addMethod in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:52:25)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ProductServiceStack/ProductServiceApi/Default/products/{productId}/GET/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductServiceApiproductsproductIdGET139D5998"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addMethod in aws-cdk-lib...",
+        "new ProductServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\product-service-stack.ts:52:25)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\product-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ]
+}

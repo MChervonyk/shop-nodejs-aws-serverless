@@ -1,0 +1,51 @@
+{
+  "version": "54.0.0",
+  "files": {
+    "5c32dd1d1388e7e503159511f073a9ab9628357cff0596e47dbad952d47bf149": {
+      "displayName": "GetProductsListFunction/Code",
+      "source": {
+        "path": "asset.5c32dd1d1388e7e503159511f073a9ab9628357cff0596e47dbad952d47bf149",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-eu-west-1-ad5d7041": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-eu-west-1",
+          "objectKey": "5c32dd1d1388e7e503159511f073a9ab9628357cff0596e47dbad952d47bf149.zip",
+          "region": "eu-west-1",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-eu-west-1"
+        }
+      }
+    },
+    "027baf16fe267f828d0dbe7dc435bb9aefdbacfa784b90048a7184e4acf7e8d7": {
+      "displayName": "GetProductsByIdFunction/Code",
+      "source": {
+        "path": "asset.027baf16fe267f828d0dbe7dc435bb9aefdbacfa784b90048a7184e4acf7e8d7",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-eu-west-1-29cbf8b4": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-eu-west-1",
+          "objectKey": "027baf16fe267f828d0dbe7dc435bb9aefdbacfa784b90048a7184e4acf7e8d7.zip",
+          "region": "eu-west-1",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-eu-west-1"
+        }
+      }
+    },
+    "3b1181529f5388aaff06c8f977cf74f55a34a6dfde242725964b223c58a3fa7b": {
+      "displayName": "ProductServiceStack Template",
+      "source": {
+        "path": "ProductServiceStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-eu-west-1-46a1542b": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-eu-west-1",
+          "objectKey": "3b1181529f5388aaff06c8f977cf74f55a34a6dfde242725964b223c58a3fa7b.json",
+          "region": "eu-west-1",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-eu-west-1"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
