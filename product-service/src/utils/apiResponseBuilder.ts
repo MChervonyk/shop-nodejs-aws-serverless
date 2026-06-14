@@ -1,39 +1,30 @@
-import {winstonLogger} from "./winstonLogger";
-
-interface ResponseInterface {
-    statusCode: number
-    headers: Object,
-    body: Object
-}
+import { APIGatewayProxyResult } from 'aws-lambda';
+import { winstonLogger } from './winstonLogger';
 
 const defaultHeaders = {
-    'Access-Control-Allow-Methods': '*',
-    'Access-Control-Allow-Headers': '*',
-    'Access-Control-Allow-Origin': '*'
+  'Access-Control-Allow-Methods': '*',
+  'Access-Control-Allow-Headers': '*',
+  'Access-Control-Allow-Origin': '*',
 };
 
-const errorResponse = ( err: Error, statusCode: number = 500 ): ResponseInterface => {
-    winstonLogger.logError( `Error: ${ err.message  }` );
+const errorResponse = (err: Error, statusCode: number = 500): APIGatewayProxyResult => {
+  winstonLogger.logError(`Error: ${err.message}`);
 
-    return {
-        statusCode,
-        headers: {
-            ...defaultHeaders
-        },
-        body: JSON.stringify( { message: err.message || 'Something went wrong !!!' })
-    }
-}
+  return {
+    statusCode,
+    headers: { ...defaultHeaders },
+    body: JSON.stringify({ message: err.message || 'Something went wrong !!!' }),
+  };
+};
 
-const successResponse = ( body: Object, statusCode: number = 200 ): ResponseInterface => {
-    winstonLogger.logRequest( `Lambda successfully invoked and finished` );
+const successResponse = (body: object, statusCode: number = 200): APIGatewayProxyResult => {
+  winstonLogger.logRequest('Lambda successfully invoked and finished');
 
-    return {
-        statusCode,
-        headers: {
-            ...defaultHeaders
-        },
-        body: JSON.stringify( body )
-    }
-}
+  return {
+    statusCode,
+    headers: { ...defaultHeaders },
+    body: JSON.stringify(body),
+  };
+};
 
-export { errorResponse, successResponse, ResponseInterface };
+export { errorResponse, successResponse };
