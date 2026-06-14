@@ -1,6 +1,10 @@
 import * as cdk from 'aws-cdk-lib';
 import * as lambda from 'aws-cdk-lib/aws-lambda';
 import * as apigateway from 'aws-cdk-lib/aws-apigateway';
+import * as sqs from 'aws-cdk-lib/aws-sqs';
+import * as sns from 'aws-cdk-lib/aws-sns';
+import * as snsSubscriptions from 'aws-cdk-lib/aws-sns-subscriptions';
+import * as lambdaEventSources from 'aws-cdk-lib/aws-lambda-event-sources';
 import * as path from 'path';
 import { Construct } from 'constructs';
 import { NodejsFunction } from 'aws-cdk-lib/aws-lambda-nodejs';
@@ -12,7 +16,7 @@ export class ProductServiceStack extends cdk.Stack {
     const sharedLambdaProps: Partial<lambda.FunctionProps> = {
       runtime: lambda.Runtime.NODEJS_18_X,
       environment: {
-        PRODUCT_AWS_REGION: 'us-east-1',
+        PRODUCT_AWS_REGION: 'eu-west-1',
       },
     };
 
@@ -31,6 +35,43 @@ export class ProductServiceStack extends cdk.Stack {
       entry: path.join(__dirname, '..', 'src', 'handlers', 'getProductsById.ts'),
       handler: 'handler',
     });
+
+    // SQS Queue: catalogItemsQueue
+    const catalogItemsQueue = new sqs.Queue(this, 'CatalogItemsQueue', {
+      queueName: 'catalogItemsQueue',
+    });
+
+    // SNS Topic: createProductTopic
+    const createProductTopic = new sns.Topic(this, 'CreateProductTopic', {
+      topicName: 'createProductTopic',
+    });
+
+    // Email subscription for SNS
+    createProductTopic.addSubscription(
+      new snsSubscriptions.EmailSubscription('mykhailo_chervonyk@epam.com')
+    );
+
+    // Lambda: catalogBatchProcess
+    const catalogBatchProcess = new NodejsFunction(this, 'CatalogBatchProcessFunction', {
+      ...sharedLambdaProps,
+      functionName: 'catalogBatchProcess',
+      entry: path.join(__dirname, '..', 'src', 'handlers', 'catalogBatchProcess.ts'),
+      handler: 'handler',
+      environment: {
+        ...sharedLambdaProps.environment,
+        SNS_TOPIC_ARN: createProductTopic.topicArn,
+      },
+    });
+
+    // Grant SNS publish permissions to catalogBatchProcess
+    createProductTopic.grantPublish(catalogBatchProcess);
+
+    // SQS triggers catalogBatchProcess with batchSize 5
+    catalogBatchProcess.addEventSource(
+      new lambdaEventSources.SqsEventSource(catalogItemsQueue, {
+        batchSize: 5,
+      })
+    );
 
     // API Gateway
     const api = new apigateway.RestApi(this, 'ProductServiceApi', {
@@ -55,6 +96,23 @@ export class ProductServiceStack extends cdk.Stack {
     new cdk.CfnOutput(this, 'ApiUrl', {
       value: api.url ?? '',
       description: 'Product Service API URL',
+    });
+
+    new cdk.CfnOutput(this, 'CatalogItemsQueueUrl', {
+      value: catalogItemsQueue.queueUrl,
+      description: 'SQS Queue URL for catalog items',
+    });
+
+    new cdk.CfnOutput(this, 'CatalogItemsQueueArn', {
+      value: catalogItemsQueue.queueArn,
+      description: 'SQS Queue ARN for catalog items',
+      exportName: 'CatalogItemsQueueArn',
+    });
+
+    new cdk.CfnOutput(this, 'CatalogItemsQueueUrlOutput', {
+      value: catalogItemsQueue.queueUrl,
+      description: 'SQS Queue URL for catalog items',
+      exportName: 'CatalogItemsQueueUrl',
     });
   }
 }

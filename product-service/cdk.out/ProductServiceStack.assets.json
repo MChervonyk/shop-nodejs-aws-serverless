@@ -31,16 +31,31 @@
         }
       }
     },
-    "3b1181529f5388aaff06c8f977cf74f55a34a6dfde242725964b223c58a3fa7b": {
+    "fa506939f9da715d146a12b33ced761987462bc29ed2b9d4578a39fcc5ef5945": {
+      "displayName": "CatalogBatchProcessFunction/Code",
+      "source": {
+        "path": "asset.fa506939f9da715d146a12b33ced761987462bc29ed2b9d4578a39fcc5ef5945",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-eu-west-1-1bfe5a0a": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-eu-west-1",
+          "objectKey": "fa506939f9da715d146a12b33ced761987462bc29ed2b9d4578a39fcc5ef5945.zip",
+          "region": "eu-west-1",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-eu-west-1"
+        }
+      }
+    },
+    "1a4659a2ade0b4212bd363bf2bcbbfd584ec2fc8d4f43d87764b28c592216be0": {
       "displayName": "ProductServiceStack Template",
       "source": {
         "path": "ProductServiceStack.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-eu-west-1-46a1542b": {
+        "current_account-eu-west-1-3a8127cf": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-eu-west-1",
-          "objectKey": "3b1181529f5388aaff06c8f977cf74f55a34a6dfde242725964b223c58a3fa7b.json",
+          "objectKey": "1a4659a2ade0b4212bd363bf2bcbbfd584ec2fc8d4f43d87764b28c592216be0.json",
           "region": "eu-west-1",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-eu-west-1"
         }

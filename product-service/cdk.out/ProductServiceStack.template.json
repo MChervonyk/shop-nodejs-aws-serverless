@@ -45,7 +45,7 @@
     },
     "Environment": {
      "Variables": {
-      "PRODUCT_AWS_REGION": "us-east-1"
+      "PRODUCT_AWS_REGION": "eu-west-1"
      }
     },
     "FunctionName": "getProductsList",
@@ -113,7 +113,7 @@
     },
     "Environment": {
      "Variables": {
-      "PRODUCT_AWS_REGION": "us-east-1"
+      "PRODUCT_AWS_REGION": "eu-west-1"
      }
     },
     "FunctionName": "getProductsById",
@@ -134,6 +134,171 @@
     "aws:asset:path": "asset.027baf16fe267f828d0dbe7dc435bb9aefdbacfa784b90048a7184e4acf7e8d7",
     "aws:asset:is-bundled": true,
     "aws:asset:property": "Code"
+   }
+  },
+  "CatalogItemsQueueB3B6CE23": {
+   "Type": "AWS::SQS::Queue",
+   "Properties": {
+    "QueueName": "catalogItemsQueue"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "ProductServiceStack/CatalogItemsQueue/Resource"
+   }
+  },
+  "CreateProductTopicE4CD9217": {
+   "Type": "AWS::SNS::Topic",
+   "Properties": {
+    "TopicName": "createProductTopic"
+   },
+   "Metadata": {
+    "aws:cdk:path": "ProductServiceStack/CreateProductTopic/Resource"
+   }
+  },
+  "CreateProductTopicmykhailochervonykepamcom591123F4": {
+   "Type": "AWS::SNS::Subscription",
+   "Properties": {
+    "Endpoint": "mykhailo_chervonyk@epam.com",
+    "Protocol": "email",
+    "TopicArn": {
+     "Ref": "CreateProductTopicE4CD9217"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ProductServiceStack/CreateProductTopic/mykhailo_chervonyk@epam.com/Resource"
+   }
+  },
+  "CatalogBatchProcessFunctionServiceRole3C702900": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "lambda.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "ManagedPolicyArns": [
+     {
+      "Fn::Join": [
+       "",
+       [
+        "arn:",
+        {
+         "Ref": "AWS::Partition"
+        },
+        ":iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+       ]
+      ]
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ProductServiceStack/CatalogBatchProcessFunction/ServiceRole/Resource"
+   }
+  },
+  "CatalogBatchProcessFunctionServiceRoleDefaultPolicyB9217C7E": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sns:Publish",
+       "Effect": "Allow",
+       "Resource": {
+        "Ref": "CreateProductTopicE4CD9217"
+       }
+      },
+      {
+       "Action": [
+        "sqs:ReceiveMessage",
+        "sqs:ChangeMessageVisibility",
+        "sqs:GetQueueUrl",
+        "sqs:DeleteMessage",
+        "sqs:GetQueueAttributes"
+       ],
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::GetAtt": [
+         "CatalogItemsQueueB3B6CE23",
+         "Arn"
+        ]
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "CatalogBatchProcessFunctionServiceRoleDefaultPolicyB9217C7E",
+    "Roles": [
+     {
+      "Ref": "CatalogBatchProcessFunctionServiceRole3C702900"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ProductServiceStack/CatalogBatchProcessFunction/ServiceRole/DefaultPolicy/Resource"
+   }
+  },
+  "CatalogBatchProcessFunction4D575434": {
+   "Type": "AWS::Lambda::Function",
+   "Properties": {
+    "Code": {
+     "S3Bucket": {
+      "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-eu-west-1"
+     },
+     "S3Key": "fa506939f9da715d146a12b33ced761987462bc29ed2b9d4578a39fcc5ef5945.zip"
+    },
+    "Environment": {
+     "Variables": {
+      "PRODUCT_AWS_REGION": "eu-west-1",
+      "SNS_TOPIC_ARN": {
+       "Ref": "CreateProductTopicE4CD9217"
+      }
+     }
+    },
+    "FunctionName": "catalogBatchProcess",
+    "Handler": "index.handler",
+    "Role": {
+     "Fn::GetAtt": [
+      "CatalogBatchProcessFunctionServiceRole3C702900",
+      "Arn"
+     ]
+    },
+    "Runtime": "nodejs18.x"
+   },
+   "DependsOn": [
+    "CatalogBatchProcessFunctionServiceRoleDefaultPolicyB9217C7E",
+    "CatalogBatchProcessFunctionServiceRole3C702900"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ProductServiceStack/CatalogBatchProcessFunction/Resource",
+    "aws:asset:path": "asset.fa506939f9da715d146a12b33ced761987462bc29ed2b9d4578a39fcc5ef5945",
+    "aws:asset:is-bundled": true,
+    "aws:asset:property": "Code"
+   }
+  },
+  "CatalogBatchProcessFunctionSqsEventSourceProductServiceStackCatalogItemsQueue9C0AFB6C44CB3C69": {
+   "Type": "AWS::Lambda::EventSourceMapping",
+   "Properties": {
+    "BatchSize": 5,
+    "EventSourceArn": {
+     "Fn::GetAtt": [
+      "CatalogItemsQueueB3B6CE23",
+      "Arn"
+     ]
+    },
+    "FunctionName": {
+     "Ref": "CatalogBatchProcessFunction4D575434"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ProductServiceStack/CatalogBatchProcessFunction/SqsEventSource:ProductServiceStackCatalogItemsQueue9C0AFB6C/Resource"
    }
   },
   "ProductServiceApiFE734E24": {
@@ -639,7 +804,7 @@
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/02Qy26EMAxFv2X2waWMKrVLhqq7PsR8APIEQ8MjQdgpGiH+vUqYPlbnOle+vkoG2cMTpAdcONF1nwzmAutZUPcKF67WAcdLjZV1NXUMbxEv3moxziqDI6ylG0gVjQ3cFB8rZCZhyAMUH+HkdU9yQia1p8FaNPY3pGjsB82jYTbObgon06LQgldYS2LJJxPT/2SutfNW1DNNg7uOZCW8/pvOgm2stIuS2PlZU2zwSvLp6mDe1I97OxL1tqnYPuwb2wbr3cvkZVPhI6Dju68shftHSA8dG5PM3ooZCcqd31zQ6L9VAQAA"
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/22RTU8CMRCGfwv3MiLERI+AekNx1zsp3QEHdtu6M4WQpv/dtIsfB0/vM++k89UpTO8eYDLSZx6b5jhuaQuxFm2OSp95E1vdbRu9sa7BA8NLkedgjZCzinQHsXItquXOFl27lswlhwMlxbONZkZhmGdRPINFMEeUhWZUQ3mIy539qfp0Qiu1C73Blfae7D7X+99dY98RMzmbFH8yxLeAoYxTICm2DPHdeTLZHKAOWzY9+dJtubN/46S0p70WPOsLxApZ5p7Ker84N8YFK+oRfesuHVrJ7p+oFr0vQwxQIZe5y8YrlA/X5OSVvrPXJoVTUuVa+f1109cgPkhS+SfgwDen6QRu72EyOjDRuA9WqEOoBv0CT3idjdYBAAA="
    },
    "Metadata": {
     "aws:cdk:path": "ProductServiceStack/CDKMetadata/Default"
@@ -690,6 +855,33 @@
       "/"
      ]
     ]
+   }
+  },
+  "CatalogItemsQueueUrl": {
+   "Description": "SQS Queue URL for catalog items",
+   "Value": {
+    "Ref": "CatalogItemsQueueB3B6CE23"
+   }
+  },
+  "CatalogItemsQueueArn": {
+   "Description": "SQS Queue ARN for catalog items",
+   "Value": {
+    "Fn::GetAtt": [
+     "CatalogItemsQueueB3B6CE23",
+     "Arn"
+    ]
+   },
+   "Export": {
+    "Name": "CatalogItemsQueueArn"
+   }
+  },
+  "CatalogItemsQueueUrlOutput": {
+   "Description": "SQS Queue URL for catalog items",
+   "Value": {
+    "Ref": "CatalogItemsQueueB3B6CE23"
+   },
+   "Export": {
+    "Name": "CatalogItemsQueueUrl"
    }
   }
  },

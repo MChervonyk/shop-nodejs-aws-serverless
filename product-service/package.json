@@ -24,6 +24,7 @@
   "author": "JSCC",
   "license": "MIT",
   "dependencies": {
+    "@aws-sdk/client-sns": "^3.400.0",
     "uuid": "^8.3.2",
     "winston": "^3.3.3"
   }

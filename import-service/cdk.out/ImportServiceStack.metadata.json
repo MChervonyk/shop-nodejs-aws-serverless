@@ -1,0 +1,499 @@
+{
+  "/ImportServiceStack": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/Custom::S3AutoDeleteObjectsCustomResourceProvider": [
+    {
+      "type": "aws:cdk:is-custom-resource-handler-customResourceProvider",
+      "data": true
+    }
+  ],
+  "/ImportServiceStack/ApiUrl": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ApiUrl"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:96:5)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/BucketName": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BucketName"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:101:5)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportBucket/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportBucketBAF3A8E9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:21:26)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketAutoDeleteObjects"
+      }
+    }
+  ],
+  "/ImportServiceStack/ImportBucket/AllowBucketNotificationsToImportServiceStackImportFileParserFunction02AE6ACE": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportBucketAllowBucketNotificationsToImportServiceStackImportFileParserFunction02AE6ACE40B239DE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addEventNotification in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:70:18)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Role": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportProductsFileFunction/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportProductsFileFunction41430F60"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:42:32)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportFileParserFunction/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportFileParserFunction44AF8EB5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:50:30)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/BucketNotificationsHandler050a0587b7544547bf325f094a3db834/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BucketNotificationsHandler050a0587b7544547bf325f094a3db8347ECC3691"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addEventNotification in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:70:18)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApi8F88CB06"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:77:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/Account": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApiAccount5EE124AD"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:77:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/Endpoint": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApiEndpoint08D58EAA"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:77:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportBucket/Policy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportBucketPolicy77CCB6EA"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:21:26)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals..."
+      ]
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketPolicyStatements"
+      }
+    }
+  ],
+  "/ImportServiceStack/ImportBucket/AutoDeleteObjectsCustomResource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportBucketAutoDeleteObjectsCustomResource1C99B8C5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportBucket/Notifications/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportBucketNotifications556BF97E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addEventNotification in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:70:18)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportProductsFileFunction/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportProductsFileFunctionServiceRole908F92AC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:42:32)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportFileParserFunction/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportFileParserFunctionServiceRoleAE621202"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new NodejsFunction in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:50:30)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/BucketNotificationsHandler050a0587b7544547bf325f094a3db834/Role/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BucketNotificationsHandler050a0587b7544547bf325f094a3db834RoleB6FB88EC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addEventNotification in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:70:18)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/CloudWatchRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApiCloudWatchRoleB1286A0B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:77:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/Deployment/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApiDeployment3C31EF8C8a57ee906557c97bb594729129cb363e"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:77:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/DeploymentStage.prod/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApiDeploymentStageprod6E938E1D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:77:17)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportBucket/Notifications/HandlerPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportBucketNotificationsHandlerPolicy903F1DCC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addEventNotification in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:70:18)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportProductsFileFunction/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportProductsFileFunctionServiceRoleDefaultPolicyF4DDFD49"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportFileParserFunction/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportFileParserFunctionServiceRoleDefaultPolicyA6BC6855"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/Default/OPTIONS/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApiOPTIONS006BA8D8"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new RestApi2 in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:77:17)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/Default/import/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApiimport7D50D4D2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...RootResource.addResource in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:88:37)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/Default/import/OPTIONS/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApiimportOPTIONS0D107BC8"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...RootResource.addResource in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:88:37)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)"
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/Default/import/GET/ApiPermission.ImportServiceStackImportServiceApiAA3B25C9.GET..import": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApiimportGETApiPermissionImportServiceStackImportServiceApiAA3B25C9GETimport058599A4"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addMethod in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:89:20)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/Default/import/GET/ApiPermission.Test.ImportServiceStackImportServiceApiAA3B25C9.GET..import": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApiimportGETApiPermissionTestImportServiceStackImportServiceApiAA3B25C9GETimport0ABB6BE5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addMethod in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:89:20)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node..."
+      ]
+    }
+  ],
+  "/ImportServiceStack/ImportServiceApi/Default/import/GET/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ImportServiceApiimportGET6BDAA231"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addMethod in aws-cdk-lib...",
+        "new ImportServiceStack (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\import-service-stack.ts:89:20)",
+        "<anonymous> (C:\\Users\\Mykhailo_Chervonyk\\Documents\\Projects\\shop-nodejs-aws-serverless\\import-service\\infra\\app.ts:6:1)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    }
+  ]
+}
